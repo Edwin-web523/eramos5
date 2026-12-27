@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Éramos 5</title>
+<meta name="claude:search" content="Página de la demo gratuita del videojuego Éramos 5, una aventura de misterio en primera persona para Windows. Muestra la historia, los personajes, capturas, descarga, requisitos y preguntas frecuentes. Portada nocturna con una barca frente a un volcán y secciones con los colores del barrio y la isla. Landing page, demo, web del juego.">
+<meta name="description" content="Cuatro amigos, un mensaje a las 3:33 y una barca con cinco asientos. Demo gratis de una aventura en primera persona para Windows.">
+<meta property="og:title" content="Éramos 5">
+<meta property="og:description" content="Cuatro amigos, un mensaje a las 3:33 y una barca con cinco asientos. Demo gratis para Windows.">
+<meta property="og:image" content="https://edwin-web523.github.io/eramos5/img/portada.jpg">
+<meta property="og:url" content="https://edwin-web523.github.io/eramos5/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--noche:#060c1c;--lava:#ff6b3d;--tinta:#14121c;--cal:#fff8ec;--sol:#ffc93c;--mar:#12b5b0;--arena:#e3c08e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--noche);color:var(--cal);font:18px/1.55 Jost,"Century Gothic",Futura,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h2{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:700;text-wrap:balance}
+h3{font-size:23px;line-height:1.2;font-weight:600}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.lead{font-size:20px;max-width:58ch;margin-top:18px}
+.compra{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border:0;border-radius:12px;background:var(--lava);color:var(--tinta);font:600 19px/1.2 Jost,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
+.compra:hover{background:#ff8a63}
+
+.hero{position:relative;min-height:min(100svh,860px);display:flex;flex-direction:column;background:var(--noche) url(img/portada.jpg) 72% 50%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#060c1cd9,#060c1c73 45%,#060c1c00 70%),linear-gradient(0deg,#060c1c,#060c1c00 22%)}
+.hero>*{position:relative}
+nav{display:flex;align-items:center;gap:8px 28px;padding:18px max(5vw,20px);width:100%}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav a:first-child{margin-right:auto}
+nav img{width:44px;height:44px;border-radius:10px}
+.titulo{margin-block:auto;padding:24px max(5vw,20px) 72px;width:100%}
+.titulo h1 img{width:min(560px,100%);filter:brightness(1.5)}
+.titulo p{font-size:clamp(20px,2.4vw,25px);line-height:1.4;max-width:27em;margin:26px 0 30px;text-wrap:pretty}
+.titulo small{display:block;margin-top:16px;font-size:16px}
+
+.historia .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center}
+.movil{background:#111a33;border:10px solid #000;border-radius:38px;padding:34px 22px 40px;max-width:380px;width:100%;margin:auto;box-shadow:0 0 0 2px #33405f}
+.movil time{display:block;text-align:center;font-size:68px;line-height:1;font-weight:500}
+.movil span{display:block;text-align:center;margin:6px 0 26px;color:#b9c4de}
+.movil p{background:#26345a;border-radius:18px;padding:14px 18px;margin-top:10px;font-size:18px;line-height:1.4}
+.movil p b{display:block;font-size:15px;font-weight:500;color:#b9c4de}
+
+.barrio{background:var(--sol);color:var(--tinta);padding-bottom:0}
+.barrio .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(32px,6vw,96px)}
+.barrio .lead{margin:0}
+.grupo{grid-column:1/-1;margin-top:32px}
+.grupo img{width:100%;aspect-ratio:900/450;object-fit:cover;object-position:50% 85%;border-radius:20px 20px 0 0}
+.quien{background:var(--tinta);color:var(--cal);padding-block:36px 64px}
+.quien ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.quien p{font-size:17px;margin-top:6px}
+
+.isla{background:var(--arena);color:var(--tinta)}
+.juega{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:44px}
+.juega img{border-radius:16px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:18px}
+.juega p{max-width:52ch;margin-top:6px}
+
+.fotos{background:#0a5f63}
+.cab{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between}
+.cab div{display:flex;gap:10px}
+.cab button{width:52px;height:52px;border-radius:50%;border:2px solid var(--cal);background:none;color:var(--cal);cursor:pointer;display:grid;place-items:center}
+.cab button:hover{background:var(--cal);color:#0a5f63}
+.tira{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding-bottom:16px;scrollbar-color:var(--cal) transparent}
+.tira figure{flex:0 0 min(820px,88%);margin:0;scroll-snap-align:start}
+.tira img{border-radius:16px;width:100%}
+.tira figcaption{margin-top:12px}
+
+.pago{background:var(--lava);color:var(--tinta)}
+.pago .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.ficha{background:var(--cal);border-radius:24px;padding:clamp(24px,4vw,44px)}
+.precio{font-size:clamp(60px,9vw,92px);line-height:1;font-weight:700;font-variant-numeric:tabular-nums}
+.precio small{font-size:22px;font-weight:500;margin-left:8px}
+.ficha ul{padding:0;list-style:none;margin:22px 0 28px}
+.ficha li{padding:11px 0;border-bottom:1px solid #14121c26}
+.ficha .compra{width:100%;background:var(--tinta);color:var(--cal)}
+.ficha .compra:hover{background:#322d45}
+.ficha p{margin-top:14px;font-size:16px}
+.pago dl{margin-top:30px}
+.pago dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid #14121c4d}
+.pago dt{font-weight:600}
+
+details{border-top:1px solid #33405f}
+details:last-of-type{border-bottom:1px solid #33405f}
+summary{cursor:pointer;padding:20px 0;font-size:21px;font-weight:500}
+details p{padding:0 0 24px;max-width:66ch}
+.dudas .in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:32px clamp(32px,6vw,96px)}
+footer{background:#03060f;padding:44px max(5vw,20px);font-size:16px}
+footer .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 48px;align-items:center}
+footer img{width:190px;filter:brightness(1.3)}
+dialog{border:0;border-radius:22px;background:var(--cal);color:var(--tinta);padding:32px;max-width:min(440px,calc(100vw - 40px))}
+dialog::backdrop{background:#03060fcc}
+dialog p{margin:12px 0 24px}
+
+@media(max-width:820px){
+.historia .in,.barrio .in,.pago .in,.dudas .in{grid-template-columns:minmax(0,1fr)}
+.quien ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+nav a.sec{display:none}
+.hero{background-size:auto 62%;background-position:86% 0;background-repeat:no-repeat}
+.hero::before{background:linear-gradient(0deg,#060c1c 38%,#060c1c00 50%)}
+.titulo{margin-block:auto 0;padding-bottom:44px}
+.titulo .compra{width:100%}
+.juega{grid-template-columns:minmax(0,1fr)}
+footer .in{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Principal">
+    <a href="#inicio" aria-label="Éramos 5, inicio"><img src="img/icono.png" alt=""></a>
+    <a class="sec" href="#historia">Historia</a>
+    <a class="sec" href="#juego">El juego</a>
+    <a class="sec" href="#capturas">Capturas</a>
+    <a href="#descargar">Descargar</a>
+  </nav>
+  <div class="titulo" id="inicio">
+    <h1><img src="img/logo.png" alt="Éramos 5" width="1100" height="254"></h1>
+    <p>Cuatro amigos reciben el mismo mensaje. En el muelle los espera una barca con cinco asientos.</p>
+    <a class="compra" data-descarga href="#descargar">Descargar la demo gratis</a>
+    <small>Para Windows 10 y 11. Textos en español.</small>
+  </div>
+</header>
+
+<main>
+<section class="band historia" id="historia">
+  <div class="in">
+    <div>
+      <h2>El barrio lleva once días sin agua</h2>
+      <p class="lead">Mami le dice a Edwin que no salga: soñó con el mar. Esa madrugada suena el celular. A Yancel, Eudson y Dustin les llega lo mismo, a la misma hora y desde el mismo número.</p>
+      <p class="lead">Se juntan bajo la mata de mango, lo discuten y deciden ir. Una tormenta los separa, y Edwin despierta solo en una isla con un volcán encendido. Hay que encontrar a los demás. También hay que averiguar quién los llamó y quién iba sentado atrás.</p>
+    </div>
+    <div class="movil">
+      <time>3:33</time><span>Número desconocido</span>
+      <p>El agua de tu barrio no se fue. Se la llevaron.</p>
+      <p>Muelle viejo, cuando baje el sol. Vengan los cuatro.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band barrio">
+  <div class="in">
+    <h2>Amigos de toda la vida</h2>
+    <p class="lead">Pelean, compran, opinan y se acuerdan de cómo los tratas. Si te pasas, se enfadan y se van. Si los cuidas, vuelven.</p>
+    <div class="grupo"><img src="img/amigos.jpg" alt="Edwin, Yancel, Eudson y Dustin en una calle del barrio, con casas de colores detrás" width="900" height="520"></div>
+  </div>
+</section>
+<section class="band quien" aria-label="Los personajes">
+  <ul class="in">
+    <li><h3>Edwin</h3><p>Eres tú. Inventas cosas que casi funcionan.</p></li>
+    <li><h3>Yancel</h3><p>Ve secretos donde los demás ven piedras, y te los señala.</p></li>
+    <li><h3>Eudson</h3><p>Es capaz de parar a un enemigo a fuerza de discutir con él.</p></li>
+    <li><h3>Dustin</h3><p>Dibujó el viaje antes del mensaje. Comparte su agua contigo.</p></li>
+  </ul>
+</section>
+
+<section class="band isla" id="juego">
+  <div class="in">
+    <h2>Contra el fuego, agua</h2>
+    <div class="juega">
+      <article><img src="img/brasas.jpg" alt="Brasas encendidas en un cañón, con el volcán al fondo" loading="lazy" width="1280" height="720"><h3>Enfría la lava y camina por encima</h3><p>El Hidroblaster convierte la lava en roca firme y apaga las Brasas. El agua no sale de la nada: llena el tanque en manantiales, barriles y charcas.</p></article>
+      <article><img src="img/coloso.jpg" alt="El Coloso de la Montaña con el pecho abierto, listo para recibir agua" loading="lazy" width="1280" height="720"><h3>Planta cara al Coloso de la Montaña</h3><p>Esquiva el golpe, moja el puño que se queda clavado y apunta al pecho cuando se abra. Tus amigos pelean a tu lado.</p></article>
+      <article><img src="img/calle.jpg" alt="Calle del barrio con banderines, carros y fachadas de colores" loading="lazy" width="1280" height="720"><h3>Date una vuelta por el barrio</h3><p>Colmado, barbería, banca y vecinos con sus rutinas. Todo empieza aquí, antes de subir a la barca.</p></article>
+      <article><img src="img/faro.jpg" alt="Faro y puesto de un comerciante en el pueblo de la isla" loading="lazy" width="1280" height="720"><h3>Gana Gotas y mejora tu equipo</h3><p>Busca cofres, ayuda al pueblo y lleva tus Gotas al taller de Chispa para tener más presión, más tanque y más alcance.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band fotos" id="capturas">
+  <div class="in">
+    <div class="cab"><h2>Capturas del juego</h2>
+      <div><button id="antes" aria-label="Captura anterior"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l-7 7 7 7"/></svg></button><button id="luego" aria-label="Captura siguiente"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="tira" id="tira" tabindex="0" role="group" aria-label="Capturas, desliza hacia los lados">
+      <figure><img src="img/barberia.jpg" alt="Fachada azul de la Barbería El Flow" width="1280" height="720"><figcaption>La Barbería El Flow, en el barrio</figcaption></figure>
+      <figure><img src="img/orilla.jpg" alt="Playa con palmeras y una barca en la orilla" loading="lazy" width="1280" height="720"><figcaption>La orilla de la isla</figcaption></figure>
+      <figure><img src="img/huerto.jpg" alt="Rulo, un vecino con sombrero, junto a su huerto seco" loading="lazy" width="1280" height="720"><figcaption>Rulo y su huerto sin agua</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band pago" id="descargar">
+  <div class="in">
+    <div>
+      <h2>Lo que necesita tu PC</h2>
+      <dl>
+        <div><dt>Sistema</dt><dd>Windows 10 u 11 de 64 bits</dd></div>
+        <div><dt>Gráfica</dt><dd>Compatible con Vulkan. Probado en una Intel HD 530 integrada, en calidad baja</dd></div>
+        <div><dt>Espacio</dt><dd>400 MB libres</dd></div>
+        <div><dt>Descarga</dt><dd>294 MB</dd></div>
+        <div><dt>Controles</dt><dd>Teclado y ratón</dd></div>
+      </dl>
+    </div>
+    <div class="ficha">
+      <h3>Éramos 5, la demo</h3>
+      <div class="precio">Gratis</div>
+      <ul><li>El barrio y la Isla de Ceniza</li><li>Sin anuncios ni compras dentro del juego</li><li>Instalador para Windows</li></ul>
+      <a class="compra" data-descarga href="#descargar">Descargar la demo</a>
+      <p id="estado">La descarga todavía no está abierta.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band dudas">
+  <div class="in">
+    <h2>Antes de jugar</h2>
+    <div>
+      <details open><summary>¿De verdad es gratis?</summary><p>Sí. Descargas la demo, la instalas y juegas, sin pagar y sin dar datos de tarjeta.</p></details>
+      <details><summary>¿Cuándo sale el juego completo?</summary><p>Todavía no tiene fecha. Será de pago, y la fecha y el precio se anunciarán en esta página.</p></details>
+      <details><summary>¿Por qué Windows me muestra un aviso al instalar?</summary><p>El instalador todavía no lleva firma digital. Si sale «Windows protegió su PC», pulsa «Más información» y después «Ejecutar de todas formas». Hazlo solo si lo descargaste desde esta página.</p></details>
+      <details><summary>¿La historia termina en la demo?</summary><p>No. La demo cuenta el principio y deja preguntas abiertas. El juego completo sigue desde ahí.</p></details>
+      <details><summary>¿Se usó inteligencia artificial?</summary><p>Sí. Las voces de los cinco vecinos de la isla están generadas con IA, y también se usó IA como ayuda para desarrollar el juego.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="in">
+  <img src="img/logo.png" alt="Éramos 5" width="1100" height="254">
+  <p>Un juego de Edwin, hecho con Godot Engine. El Hidroblaster está basado en <a href="https://sketchfab.com/3d-models/apocalyptic-flamethrower-3f3ed85845574db48b4c943161469d14">Apocalyptic Flamethrower</a>, de <a href="https://sketchfab.com/Nazareno_rojas">Nazareno_rojas</a>, modificado y usado con licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Los demás créditos vienen con el juego.</p>
+</div></footer>
+
+<dialog id="pronto" aria-labelledby="pt"><h3 id="pt">La demo llega pronto</h3><p>Será gratis. Todavía no se puede descargar, pero este mismo botón la bajará cuando esté lista.</p><form method="dialog"><button class="compra">Entendido</button></form></dialog>
+
+<script>
+{
+  // Enlace de descarga de la demo, por ejemplo: https://github.com/.../Instalar-Eramos-5.exe
+  // Vacío = la descarga no está abierta y los botones lo dicen.
+  const DESCARGA = 'https://github.com/Edwin-web523/eramos5-descargas/releases/latest/download/Instalar-Eramos-5.exe';
+
+  const aviso = document.getElementById('pronto');
+  document.getElementById('estado').textContent = DESCARGA ? 'Pesa 294 MB.' : 'La descarga todavía no está abierta.';
+  for (const b of document.querySelectorAll('[data-descarga]')) {
+    if (DESCARGA) b.href = DESCARGA;
+    else b.addEventListener('click', e => { e.preventDefault(); aviso.showModal(); });
+  }
+  const tira = document.getElementById('tira');
+  const mover = s => tira.scrollBy({ left: s * tira.firstElementChild.offsetWidth, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+  document.getElementById('antes').addEventListener('click', () => mover(-1));
+  document.getElementById('luego').addEventListener('click', () => mover(1));
+  tira.addEventListener('keydown', e => {
+    const s = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (s) { e.preventDefault(); mover(s); }
+  });
+}
+</script>
+</body>
+</html>
