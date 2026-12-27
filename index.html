@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Éramos 5</title>
-<meta name="description" content="Cuatro amigos, un mensaje a las 3:33 y una barca con cinco asientos. Demo gratis de una aventura en primera persona para Windows.">
+<meta name="description" content="Cuatro amigos, un mensaje a las 3:33 y una barca con cinco asientos. Demo gratis de una aventura en primera persona para Windows y Android.">
 <meta property="og:title" content="Éramos 5">
-<meta property="og:description" content="Cuatro amigos, un mensaje a las 3:33 y una barca con cinco asientos. Demo gratis para Windows.">
+<meta property="og:description" content="Cuatro amigos, un mensaje a las 3:33 y una barca con cinco asientos. Demo gratis para Windows y Android.">
 <meta property="og:image" content="https://edwin-web523.github.io/eramos5/img/portada.jpg">
 <meta property="og:url" content="https://edwin-web523.github.io/eramos5/">
 <meta name="twitter:card" content="summary_large_image">
@@ -30,6 +30,9 @@ a{color:inherit}
 .lead{font-size:20px;max-width:58ch;margin-top:18px}
 .compra{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border:0;border-radius:12px;background:var(--lava);color:var(--tinta);font:600 19px/1.2 Jost,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
 .compra:hover{background:#ff8a63}
+.botones{display:flex;flex-wrap:wrap;gap:14px}
+.compra.otra{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.compra.otra:hover{background:#ffffff24}
 
 .hero{position:relative;min-height:min(100svh,860px);display:flex;flex-direction:column;background:var(--noche) url(img/portada.jpg) 72% 50%/cover}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#060c1cd9,#060c1c73 45%,#060c1c00 70%),linear-gradient(0deg,#060c1c,#060c1c00 22%)}
@@ -84,6 +87,8 @@ nav img{width:44px;height:44px;border-radius:10px}
 .ficha li{padding:11px 0;border-bottom:1px solid #14121c26}
 .ficha .compra{width:100%;background:var(--tinta);color:var(--cal)}
 .ficha .compra:hover{background:#322d45}
+.ficha .compra.otra{background:transparent;color:var(--tinta);margin-top:12px}
+.ficha .compra.otra:hover{background:#14121c14}
 .ficha p{margin-top:14px;font-size:16px}
 .pago dl{margin-top:30px}
 .pago dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid #14121c4d}
@@ -129,8 +134,8 @@ footer .in{grid-template-columns:minmax(0,1fr)}
   <div class="titulo" id="inicio">
     <h1><img src="img/logo.png" alt="Éramos 5" width="1100" height="254"></h1>
     <p>Cuatro amigos reciben el mismo mensaje. En el muelle los espera una barca con cinco asientos.</p>
-    <a class="compra" data-descarga href="#descargar">Descargar la demo gratis</a>
-    <small>Para Windows 10 y 11. Textos en español.</small>
+    <div class="botones"><a class="compra" data-descarga href="#descargar">Descargar la demo gratis</a><a class="compra otra" data-android href="https://github.com/Edwin-web523/eramos5-descargas/releases/latest/download/Eramos5.apk">Para Android</a></div>
+    <small>Para Windows 10 y 11, y para teléfonos Android. Textos en español.</small>
   </div>
 </header>
 
@@ -194,20 +199,21 @@ footer .in{grid-template-columns:minmax(0,1fr)}
 <section class="band pago" id="descargar">
   <div class="in">
     <div>
-      <h2>Lo que necesita tu PC</h2>
+      <h2>Lo que necesitas para jugar</h2>
       <dl>
-        <div><dt>Sistema</dt><dd>Windows 10 u 11 de 64 bits</dd></div>
+        <div><dt>Sistema</dt><dd>Windows 10 u 11, o Android 7 o posterior. Siempre de 64 bits</dd></div>
         <div><dt>Gráfica</dt><dd>Compatible con Vulkan. Probado en una Intel HD 530 integrada, en calidad baja</dd></div>
         <div><dt>Espacio</dt><dd>400 MB libres</dd></div>
-        <div><dt>Descarga</dt><dd>294 MB</dd></div>
-        <div><dt>Controles</dt><dd>Teclado y ratón</dd></div>
+        <div><dt>Descarga</dt><dd>294 MB en Windows, 241 MB en Android</dd></div>
+        <div><dt>Controles</dt><dd>Teclado y ratón, o la pantalla táctil</dd></div>
       </dl>
     </div>
     <div class="ficha">
       <h3>Éramos 5, la demo</h3>
       <div class="precio">Gratis</div>
-      <ul><li>El barrio y la Isla de Ceniza</li><li>Sin anuncios ni compras dentro del juego</li><li>Instalador para Windows</li></ul>
-      <a class="compra" data-descarga href="#descargar">Descargar la demo</a>
+      <ul><li>El barrio y la Isla de Ceniza</li><li>Sin anuncios ni compras dentro del juego</li><li>Para Windows y Android</li></ul>
+      <a class="compra" data-descarga href="#descargar">Descargar para Windows</a>
+      <a class="compra otra" data-android href="https://github.com/Edwin-web523/eramos5-descargas/releases/latest/download/Eramos5.apk">Descargar para Android</a>
       <p id="estado">La descarga todavía no está abierta.</p>
     </div>
   </div>
@@ -220,6 +226,7 @@ footer .in{grid-template-columns:minmax(0,1fr)}
       <details open><summary>¿De verdad es gratis?</summary><p>Sí. Descargas la demo, la instalas y juegas, sin pagar y sin dar datos de tarjeta.</p></details>
       <details><summary>¿Cuándo sale el juego completo?</summary><p>Todavía no tiene fecha. Será de pago, y la fecha y el precio se anunciarán en esta página.</p></details>
       <details><summary>¿Por qué Windows me muestra un aviso al instalar?</summary><p>El instalador todavía no lleva firma digital. Si sale «Windows protegió su PC», pulsa «Más información» y después «Ejecutar de todas formas». Hazlo solo si lo descargaste desde esta página.</p></details>
+      <details><summary>¿Cómo lo instalo en el teléfono?</summary><p>Descarga el archivo y ábrelo. Si Android te lo impide, entra en Ajustes y activa «Permitir de esta fuente». Si avisa Play Protect, es porque el juego no viene de Google Play: pulsa «Más detalles» y «Instalar de todas formas». Hazlo solo si lo descargaste desde esta página. No funciona en iPhone.</p></details>
       <details><summary>¿La historia termina en la demo?</summary><p>No. La demo cuenta el principio y deja preguntas abiertas. El juego completo sigue desde ahí.</p></details>
     </div>
   </div>
@@ -239,8 +246,17 @@ footer .in{grid-template-columns:minmax(0,1fr)}
   // Vacío = la descarga no está abierta y los botones lo dicen.
   const DESCARGA = 'https://github.com/Edwin-web523/eramos5-descargas/releases/latest/download/Instalar-Eramos-5.exe';
 
+  // En un teléfono Android, el botón principal es el de Android.
+  if (/Android/i.test(navigator.userAgent)) for (const a of document.querySelectorAll('[data-android]')) {
+    a.classList.remove('otra');
+    const w = a.parentNode.querySelector('[data-descarga]');
+    w.classList.add('otra');
+    w.textContent = 'Para Windows';
+    a.textContent = 'Descargar para Android';
+    a.after(w);
+  }
   const aviso = document.getElementById('pronto');
-  document.getElementById('estado').textContent = DESCARGA ? 'Pesa 294 MB.' : 'La descarga todavía no está abierta.';
+  document.getElementById('estado').textContent = DESCARGA ? 'La versión de Android es nueva y está en pruebas: en teléfonos modestos puede ir lenta.' : 'La descarga todavía no está abierta.';
   for (const b of document.querySelectorAll('[data-descarga]')) {
     if (DESCARGA) b.href = DESCARGA;
     else b.addEventListener('click', e => { e.preventDefault(); aviso.showModal(); });
